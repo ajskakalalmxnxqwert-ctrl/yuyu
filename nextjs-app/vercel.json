@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "app/api/snapchat/proxy/route.ts": {
+      "maxDuration": 60
+    },
+    "app/api/snapchat/search/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}
